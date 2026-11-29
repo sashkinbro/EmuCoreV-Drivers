@@ -1,5 +1,22 @@
 [
   {
+    "id": "v3kt0r-87-29-nov-2026-turnip-26-3-1-emulator-f91cfe42",
+    "name": "Turnip-26.3.1-EMULATOR (v3kt0r-87)",
+    "version": "26.3.1",
+    "tag": "29_nov_2026",
+    "family": "Turnip",
+    "variant": "Standard",
+    "gpu": "Adreno (see upstream GPU and firmware requirements)",
+    "description": "Turnip Vulkan driver package from v3kt0r-87/Mesa-Turnip-Builder, upstream release 29_nov_2026. Compiled using Android NDK 30. Package declares Android API 34 or newer. GPU model, kernel and emulator compatibility still depend on the upstream release; not a universal replacement for all Adreno devices.",
+    "recommended": false,
+    "publishedAt": "2026-11-29T10:37:26Z",
+    "downloadUrl": "https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases/download/29_nov_2026/Turnip-26.3.1-EMULATOR.zip",
+    "sourceUrl": "https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases/tag/29_nov_2026",
+    "credits": "v3kt0r-87 / Mesa / Freedreno contributors",
+    "sizeBytes": 2585874,
+    "sha256": "a5f5b7b3e053eae38a5609d7ea2f8d98a89eec62fa2c0997e9084f4ebf696601"
+  },
+  {
     "id": "droid-deck-dd-turnip-v1-0-0-dd-turnip-emu-v1-0-0-aada3c80",
     "name": "DD-Turnip-Emu-v1.0.0 (Droid-Deck)",
     "version": "1.0.0",
