@@ -2,7 +2,7 @@
 
 Shared GPU driver catalog for EmuCoreV, EmuCoreC, EmuCoreR, EmuCoreP, and EmuCoreX.
 
-**786 packages · 24 sources · Updated November 29, 2026**
+**787 packages · 24 sources · Updated November 30, 2026**
 
 The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry in [`drivers.json`](drivers.json) provides its download link, GPU requirements, description, and credits. Compatibility depends on the device, firmware, and emulator.
 
@@ -24,7 +24,7 @@ The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry
 | [Droid-Deck/Drivers](https://github.com/Droid-Deck/Drivers/releases) | 17 |
 | [faux123/turnip-faux123-driver](https://github.com/faux123/turnip-faux123-driver/releases) | 13 |
 | [sherft2607/turnip-adreno722-duo](https://github.com/sherft2607/turnip-adreno722-duo/releases) | 5 |
-| [AlexSanz0902/turnip-sd865-z](https://github.com/AlexSanz0902/turnip-sd865-z/releases) | 5 |
+| [AlexSanz0902/turnip-sd865-z](https://github.com/AlexSanz0902/turnip-sd865-z/releases) | 6 |
 | [Balemuni/Balemunis-Aurora](https://github.com/Balemuni/Balemunis-Aurora/releases) | 4 |
 | [The412Banner/Nightlies](https://github.com/The412Banner/Nightlies/releases) | 4 |
 | [WearyConcern1165/ExynosTools](https://github.com/WearyConcern1165/ExynosTools/releases) | 4 |
@@ -34,11 +34,11 @@ The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry
 | [bmdhacks/armsx2-turnip](https://github.com/bmdhacks/armsx2-turnip/releases) | 3 |
 | [sashkinbro/EmuCoreV-Drivers](https://github.com/sashkinbro/EmuCoreV-Drivers/releases) | 1 |
 | [zoerakk/qualcomm-adreno-driver](https://github.com/zoerakk/qualcomm-adreno-driver/releases) | 1 |
-| **Total** | **786** |
+| **Total** | **787** |
 
 Banners-Turnip is limited to **one selected AIO package** (`v27.0.0-20261109-r2`). Future updates replace this selection instead of importing its automated build history. The separate Nightlies source contributes only its Rutabaga packages.
 
-Recent additions: **Turnip-26.3.1-EMULATOR (v3kt0r-87)**. Package checks do not establish runtime compatibility; new entries are not automatically marked recommended.
+Recent additions: **TurnipZ-0.5.0 (AlexSanz0902)**. Package checks do not establish runtime compatibility; new entries are not automatically marked recommended.
 
 ## Automatic updates
 
