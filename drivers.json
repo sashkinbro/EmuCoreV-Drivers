@@ -1,5 +1,22 @@
 [
   {
+    "id": "v3kt0r-87-04-dec-2026-gcc-turnip-26-3-1-gcc-emulator-a2020c66",
+    "name": "Turnip-26.3.1-gcc-EMULATOR (v3kt0r-87)",
+    "version": "26.3.1",
+    "tag": "04_dec_2026-gcc",
+    "family": "Turnip",
+    "variant": "Standard",
+    "gpu": "Adreno (see upstream GPU and firmware requirements)",
+    "description": "Turnip Vulkan driver package from v3kt0r-87/Mesa-Turnip-Builder, upstream release 04_dec_2026-gcc. Compiled using Android GCC (AmanoTeam). Package declares Android API 34 or newer. GPU model, kernel and emulator compatibility still depend on the upstream release; not a universal replacement for all Adreno devices.",
+    "recommended": false,
+    "publishedAt": "2026-12-04T11:34:08Z",
+    "downloadUrl": "https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases/download/04_dec_2026-gcc/Turnip-26.3.1-gcc-EMULATOR.zip",
+    "sourceUrl": "https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases/tag/04_dec_2026-gcc",
+    "credits": "v3kt0r-87 / Mesa / Freedreno contributors",
+    "sizeBytes": 2643042,
+    "sha256": "f39474df5fde333108694638b3dece32184ddde47162256272b5f0215bb47cfd"
+  },
+  {
     "id": "armsx2-turnip-axfl3-007",
     "name": "ARMSX2 Turnip axfl3-007",
     "version": "27.0.0-devel",
