@@ -2,7 +2,7 @@
 
 Shared GPU driver catalog for EmuCoreV, EmuCoreC, EmuCoreR, EmuCoreP, and EmuCoreX.
 
-**796 packages · 24 sources · Updated December 4, 2026**
+**801 packages · 24 sources · Updated December 6, 2026**
 
 The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry in [`drivers.json`](drivers.json) provides its download link, GPU requirements, description, and credits. Compatibility depends on the device, firmware, and emulator.
 
@@ -12,7 +12,7 @@ The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry
 | --- | ---: |
 | [K11MCH1/AdrenoToolsDrivers](https://github.com/K11MCH1/AdrenoToolsDrivers/releases) | 196 |
 | [StevenMXZ/Adreno-Tools-Drivers](https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases) | 117 |
-| [Vauzi-17/710](https://github.com/Vauzi-17/710/releases) | 83 |
+| [Vauzi-17/710](https://github.com/Vauzi-17/710/releases) | 88 |
 | [Weab-chan/freedreno_turnip-CI](https://github.com/Weab-chan/freedreno_turnip-CI/releases) | 75 |
 | [whitebelyash/AdrenoToolsDrivers](https://github.com/whitebelyash/AdrenoToolsDrivers/releases) | 59 |
 | [MrPurple666/purple-turnip](https://github.com/MrPurple666/purple-turnip/releases) | 57 |
@@ -34,11 +34,11 @@ The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry
 | [bmdhacks/armsx2-turnip](https://github.com/bmdhacks/armsx2-turnip/releases) | 4 |
 | [sashkinbro/EmuCoreV-Drivers](https://github.com/sashkinbro/EmuCoreV-Drivers/releases) | 1 |
 | [zoerakk/qualcomm-adreno-driver](https://github.com/zoerakk/qualcomm-adreno-driver/releases) | 1 |
-| **Total** | **796** |
+| **Total** | **801** |
 
 Banners-Turnip is limited to **one selected AIO package** (`v27.0.0-20261109-r2`). Future updates replace this selection instead of importing its automated build history. The separate Nightlies source contributes only its Rutabaga packages.
 
-Recent additions: **Turnip-26.3.1-gcc-EMULATOR (v3kt0r-87)**. Package checks do not establish runtime compatibility; new entries are not automatically marked recommended.
+Recent additions: **Turnip-710-720-722-v4.8-sw (Vauzi-17)**, **Turnip-710-720-722-v4.8-unified (Vauzi-17)**, **Turnip-710-720-722-v4.8-vita (Vauzi-17)**, **Turnip-710-720-722-v4.8-win (Vauzi-17)** and 1 more. Package checks do not establish runtime compatibility; new entries are not automatically marked recommended.
 
 ## Automatic updates
 
