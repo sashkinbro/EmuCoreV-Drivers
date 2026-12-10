@@ -1,5 +1,22 @@
 [
   {
+    "id": "nihui-26-3-2-mesa-turnip-android-26-3-2-33544ea5",
+    "name": "mesa-turnip-android-26.3.2 (nihui)",
+    "version": "26.3.2",
+    "tag": "26.3.2",
+    "family": "Turnip",
+    "variant": "Standard",
+    "gpu": "Adreno (see upstream GPU and firmware requirements)",
+    "description": "Turnip Vulkan driver package from nihui/mesa-turnip-android-driver, upstream release 26.3.2. Android version requirements are not declared reliably in package metadata; check the upstream release. GPU model, kernel and emulator compatibility still depend on the upstream release; not a universal replacement for all Adreno devices.",
+    "recommended": false,
+    "publishedAt": "2026-12-10T09:01:04Z",
+    "downloadUrl": "https://github.com/nihui/mesa-turnip-android-driver/releases/download/26.3.2/mesa-turnip-android-26.3.2.zip",
+    "sourceUrl": "https://github.com/nihui/mesa-turnip-android-driver/releases/tag/26.3.2",
+    "credits": "nihui / Mesa / Freedreno contributors",
+    "sizeBytes": 3519329,
+    "sha256": "d21e8d2ca97de43e0eb698045168c8d2eaad18e20d9a1cbf4cd73d1e3e99d6ce"
+  },
+  {
     "id": "droid-deck-dd-turnip-v1-4-2-dd-turnip-emu-v1-4-2-e2705c9e",
     "name": "DD-Turnip-Emu-v1.4.2 (Droid-Deck)",
     "version": "1.4.2",
