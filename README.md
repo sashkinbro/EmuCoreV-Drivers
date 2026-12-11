@@ -2,7 +2,7 @@
 
 Shared GPU driver catalog for EmuCoreV, EmuCoreC, EmuCoreR, EmuCoreP, and EmuCoreX.
 
-**813 packages · 24 sources · Updated December 10, 2026**
+**816 packages · 24 sources · Updated December 11, 2026**
 
 The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry in [`drivers.json`](drivers.json) provides its download link, GPU requirements, description, and credits. Compatibility depends on the device, firmware, and emulator.
 
@@ -15,14 +15,14 @@ The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry
 | [Vauzi-17/710](https://github.com/Vauzi-17/710/releases) | 88 |
 | [Weab-chan/freedreno_turnip-CI](https://github.com/Weab-chan/freedreno_turnip-CI/releases) | 75 |
 | [whitebelyash/AdrenoToolsDrivers](https://github.com/whitebelyash/AdrenoToolsDrivers/releases) | 59 |
-| [MrPurple666/purple-turnip](https://github.com/MrPurple666/purple-turnip/releases) | 57 |
+| [MrPurple666/purple-turnip](https://github.com/MrPurple666/purple-turnip/releases) | 59 |
 | [WinNative-Emu/Drivers](https://github.com/WinNative-Emu/Drivers/releases) | 40 |
 | [v3kt0r-87/Mesa-Turnip-Builder](https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases) | 41 |
 | [PojavLauncherTeam/freedreno-builder](https://github.com/PojavLauncherTeam/freedreno-builder/releases) | 22 |
 | [nihui/mesa-turnip-android-driver](https://github.com/nihui/mesa-turnip-android-driver/releases) | 22 |
 | [bmdhacks/malisx2](https://github.com/bmdhacks/malisx2/releases) | 17 |
 | [Droid-Deck/Drivers](https://github.com/Droid-Deck/Drivers/releases) | 31 |
-| [faux123/turnip-faux123-driver](https://github.com/faux123/turnip-faux123-driver/releases) | 13 |
+| [faux123/turnip-faux123-driver](https://github.com/faux123/turnip-faux123-driver/releases) | 14 |
 | [sherft2607/turnip-adreno722-duo](https://github.com/sherft2607/turnip-adreno722-duo/releases) | 5 |
 | [AlexSanz0902/turnip-sd865-z](https://github.com/AlexSanz0902/turnip-sd865-z/releases) | 6 |
 | [Balemuni/Balemunis-Aurora](https://github.com/Balemuni/Balemunis-Aurora/releases) | 4 |
@@ -34,11 +34,11 @@ The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry
 | [bmdhacks/armsx2-turnip](https://github.com/bmdhacks/armsx2-turnip/releases) | 4 |
 | [sashkinbro/EmuCoreV-Drivers](https://github.com/sashkinbro/EmuCoreV-Drivers/releases) | 1 |
 | [zoerakk/qualcomm-adreno-driver](https://github.com/zoerakk/qualcomm-adreno-driver/releases) | 1 |
-| **Total** | **813** |
+| **Total** | **816** |
 
 Banners-Turnip is limited to **one selected AIO package** (`v27.0.0-20261109-r2`). Future updates replace this selection instead of importing its automated build history. The separate Nightlies source contributes only its Rutabaga packages.
 
-Recent additions: **mesa-turnip-android-26.3.2 (nihui)**. Package checks do not establish runtime compatibility; new entries are not automatically marked recommended.
+Recent additions: **turnip faux123 v1.3.1-turbo (faux123)**, **turnip mrpurple T31-toasted (MrPurple666)** and **turnip mrpurple T31v1-toasted (MrPurple666)**. Package checks do not establish runtime compatibility; new entries are not automatically marked recommended.
 
 ## Automatic updates
 
