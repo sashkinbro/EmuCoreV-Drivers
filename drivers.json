@@ -1,5 +1,22 @@
 [
   {
+    "id": "mrpurple666-vturnip-mrpurple-t31v2-toasted-adpkg-turnip-mrpurple-t31v2-toasted-cd1bcd85",
+    "name": "turnip mrpurple T31v2-toasted (MrPurple666)",
+    "version": "turnip_mrpurple_T31v2-toasted.adpkg",
+    "tag": "vturnip_mrpurple_T31v2-toasted.adpkg",
+    "family": "Turnip",
+    "variant": "Standard",
+    "gpu": "Adreno (see upstream GPU and firmware requirements)",
+    "description": "Turnip Vulkan driver package from MrPurple666/purple-turnip, upstream release vturnip_mrpurple_T31v2-toasted.adpkg. Open-source Vulkan driver build, MrPurple still alive. Big thanks to DISKDVD. Package declares Android API 30 or newer. GPU model, kernel and emulator compatibility still depend on the upstream release; not a universal replacement for all Adreno devices.",
+    "recommended": false,
+    "publishedAt": "2026-12-11T19:12:20Z",
+    "downloadUrl": "https://github.com/MrPurple666/purple-turnip/releases/download/vturnip_mrpurple_T31v2-toasted.adpkg/turnip_mrpurple_T31v2-toasted.adpkg.zip",
+    "sourceUrl": "https://github.com/MrPurple666/purple-turnip/releases/tag/vturnip_mrpurple_T31v2-toasted.adpkg",
+    "credits": "MrPurple666 / Mr_Purple_666 / Mesa / Freedreno contributors",
+    "sizeBytes": 3493266,
+    "sha256": "f49f0b19e69220e7bd799094cc44c60cdea7451330c9c0ed43fb802095bfd610"
+  },
+  {
     "id": "faux123-v1-3-1-turnip-faux123-v1-3-1-turbo-628c522b",
     "name": "turnip faux123 v1.3.1-turbo (faux123)",
     "version": "1.3.1",
