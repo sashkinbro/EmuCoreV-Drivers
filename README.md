@@ -2,7 +2,7 @@
 
 Shared GPU driver catalog for EmuCoreV, EmuCoreC, EmuCoreR, EmuCoreP, and EmuCoreX.
 
-**824 packages · 24 sources · Updated December 13, 2026**
+**829 packages · 24 sources · Updated December 14, 2026**
 
 The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry in [`drivers.json`](drivers.json) provides its download link, GPU requirements, description, and credits. Compatibility depends on the device, firmware, and emulator.
 
@@ -11,7 +11,7 @@ The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry
 | Source | Packages |
 | --- | ---: |
 | [K11MCH1/AdrenoToolsDrivers](https://github.com/K11MCH1/AdrenoToolsDrivers/releases) | 196 |
-| [StevenMXZ/Adreno-Tools-Drivers](https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases) | 122 |
+| [StevenMXZ/Adreno-Tools-Drivers](https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases) | 123 |
 | [Vauzi-17/710](https://github.com/Vauzi-17/710/releases) | 88 |
 | [Weab-chan/freedreno_turnip-CI](https://github.com/Weab-chan/freedreno_turnip-CI/releases) | 75 |
 | [whitebelyash/AdrenoToolsDrivers](https://github.com/whitebelyash/AdrenoToolsDrivers/releases) | 59 |
@@ -20,8 +20,8 @@ The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry
 | [v3kt0r-87/Mesa-Turnip-Builder](https://github.com/v3kt0r-87/Mesa-Turnip-Builder/releases) | 41 |
 | [PojavLauncherTeam/freedreno-builder](https://github.com/PojavLauncherTeam/freedreno-builder/releases) | 22 |
 | [nihui/mesa-turnip-android-driver](https://github.com/nihui/mesa-turnip-android-driver/releases) | 22 |
-| [bmdhacks/malisx2](https://github.com/bmdhacks/malisx2/releases) | 17 |
-| [Droid-Deck/Drivers](https://github.com/Droid-Deck/Drivers/releases) | 33 |
+| [bmdhacks/malisx2](https://github.com/bmdhacks/malisx2/releases) | 18 |
+| [Droid-Deck/Drivers](https://github.com/Droid-Deck/Drivers/releases) | 35 |
 | [faux123/turnip-faux123-driver](https://github.com/faux123/turnip-faux123-driver/releases) | 14 |
 | [sherft2607/turnip-adreno722-duo](https://github.com/sherft2607/turnip-adreno722-duo/releases) | 5 |
 | [AlexSanz0902/turnip-sd865-z](https://github.com/AlexSanz0902/turnip-sd865-z/releases) | 6 |
@@ -31,14 +31,14 @@ The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry
 | [s1mptom/freedreno_turnip-CI](https://github.com/s1mptom/freedreno_turnip-CI/releases) | 3 |
 | [crueter/GameHub-8Elite-Drivers](https://github.com/crueter/GameHub-8Elite-Drivers/releases) | 2 |
 | [The412Banner/Banners-Turnip](https://github.com/The412Banner/Banners-Turnip/releases) | 1 |
-| [bmdhacks/armsx2-turnip](https://github.com/bmdhacks/armsx2-turnip/releases) | 4 |
+| [bmdhacks/armsx2-turnip](https://github.com/bmdhacks/armsx2-turnip/releases) | 5 |
 | [sashkinbro/EmuCoreV-Drivers](https://github.com/sashkinbro/EmuCoreV-Drivers/releases) | 1 |
 | [zoerakk/qualcomm-adreno-driver](https://github.com/zoerakk/qualcomm-adreno-driver/releases) | 1 |
-| **Total** | **824** |
+| **Total** | **829** |
 
 Banners-Turnip is limited to **one selected AIO package** (`v27.0.0-20261109-r2`). Future updates replace this selection instead of importing its automated build history. The separate Nightlies source contributes only its Rutabaga packages.
 
-Recent additions: **Turnip Gen8 V41 (StevenMXZ)**, **Turnip Gen8 V41 patched (StevenMXZ)**, **Turnip v27.0.0-R4-Oneui (StevenMXZ)**, **Turnip v27.0.0-R4-Unified (StevenMXZ)** and 1 more. Package checks do not establish runtime compatibility; new entries are not automatically marked recommended.
+Recent additions: **MaliSX2 0.7.1**, **ARMSX2 Turnip axfl3-008**, **Turnip v27.0.0-R4-patch (StevenMXZ)**, **DD-Turnip-Emu-v1.6.0 (Droid-Deck)** and 1 more. Package checks do not establish runtime compatibility; new entries are not automatically marked recommended.
 
 ## Automatic updates
 
