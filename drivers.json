@@ -1,5 +1,22 @@
 [
   {
+    "id": "armsx2-turnip-axfl3-010",
+    "name": "ARMSX2 Turnip axfl3-010",
+    "version": "27.0.0-devel",
+    "tag": "axfl3-010",
+    "family": "Turnip",
+    "variant": "ARMSX2",
+    "gpu": "Adreno 6xx/7xx (including Adreno 610 and 613); not Adreno 8xx",
+    "description": "Turnip Vulkan driver package from bmdhacks/armsx2-turnip, upstream release axfl3-010. Mesa 27.0.0-devel Turnip, ARMSX2 build axfl3-010 (driverInfo carries '(git-axfl3-010)'). Package declares Android API 29 or newer. ARMSX2 recommends this driver source for Adreno 6xx/7xx; this does not establish compatibility or a performance improvement in other emulators. GPU model, kernel and emulator compatibility still depend on the upstream release; not a universal replacement for all Adreno devices.",
+    "recommended": false,
+    "publishedAt": "2026-12-16T01:46:42Z",
+    "downloadUrl": "https://github.com/bmdhacks/armsx2-turnip/releases/download/axfl3-010/turnip-axfl3-010-android.zip",
+    "sourceUrl": "https://github.com/bmdhacks/armsx2-turnip/releases/tag/axfl3-010",
+    "credits": "ARMSX2 / bmdhacks / Mesa / Freedreno contributors",
+    "sizeBytes": 3733204,
+    "sha256": "27c0a310fcaa8abedd3df73b41af843385f5c454128e71584a47ccdaab275fa1"
+  },
+  {
     "id": "armsx2-turnip-axfl3-009",
     "name": "ARMSX2 Turnip axfl3-009",
     "version": "27.0.0-devel",
