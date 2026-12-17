@@ -2,7 +2,7 @@
 
 Shared GPU driver catalog for EmuCoreV, EmuCoreC, EmuCoreR, EmuCoreP, and EmuCoreX.
 
-**831 packages · 24 sources · Updated December 16, 2026**
+**833 packages · 24 sources · Updated December 17, 2026**
 
 The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry in [`drivers.json`](drivers.json) provides its download link, GPU requirements, description, and credits. Compatibility depends on the device, firmware, and emulator.
 
@@ -21,7 +21,7 @@ The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry
 | [PojavLauncherTeam/freedreno-builder](https://github.com/PojavLauncherTeam/freedreno-builder/releases) | 22 |
 | [nihui/mesa-turnip-android-driver](https://github.com/nihui/mesa-turnip-android-driver/releases) | 22 |
 | [bmdhacks/malisx2](https://github.com/bmdhacks/malisx2/releases) | 18 |
-| [Droid-Deck/Drivers](https://github.com/Droid-Deck/Drivers/releases) | 35 |
+| [Droid-Deck/Drivers](https://github.com/Droid-Deck/Drivers/releases) | 37 |
 | [faux123/turnip-faux123-driver](https://github.com/faux123/turnip-faux123-driver/releases) | 14 |
 | [sherft2607/turnip-adreno722-duo](https://github.com/sherft2607/turnip-adreno722-duo/releases) | 5 |
 | [AlexSanz0902/turnip-sd865-z](https://github.com/AlexSanz0902/turnip-sd865-z/releases) | 6 |
@@ -34,11 +34,11 @@ The catalog includes Turnip, Qualcomm, MaliSX2, and Xclipse packages. Each entry
 | [bmdhacks/armsx2-turnip](https://github.com/bmdhacks/armsx2-turnip/releases) | 7 |
 | [sashkinbro/EmuCoreV-Drivers](https://github.com/sashkinbro/EmuCoreV-Drivers/releases) | 1 |
 | [zoerakk/qualcomm-adreno-driver](https://github.com/zoerakk/qualcomm-adreno-driver/releases) | 1 |
-| **Total** | **831** |
+| **Total** | **833** |
 
 Banners-Turnip is limited to **one selected AIO package** (`v27.0.0-20261109-r2`). Future updates replace this selection instead of importing its automated build history. The separate Nightlies source contributes only its Rutabaga packages.
 
-Recent additions: **ARMSX2 Turnip axfl3-010**. Package checks do not establish runtime compatibility; new entries are not automatically marked recommended.
+Recent additions: **DD-Turnip-Emu-v1.7.0 (Droid-Deck)** and **DD-Turnip-v1.7.0 (Droid-Deck)**. Package checks do not establish runtime compatibility; new entries are not automatically marked recommended.
 
 ## Automatic updates
 
